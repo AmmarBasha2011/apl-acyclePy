@@ -1,0 +1,20 @@
+{
+  "name": "acyclePy",
+  "package": "acycle",
+  "version": "1.0.0",
+  "title": "مكتبة acyclePy للغة APL",
+  "description": "مكتبة acyclePy للغة APL. كلمات عربية للغة APL تلف حزمة acyclePy.",
+  "entry": "acyclePy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "acycle"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "acyclePy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-acyclePy"
+}
