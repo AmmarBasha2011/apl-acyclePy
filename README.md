@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة acyclePy للغة APL
 
 مكتبة acyclePy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `acyclePy`.
